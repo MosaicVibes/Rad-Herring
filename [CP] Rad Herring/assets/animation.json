@@ -1,0 +1,108 @@
+{
+  "Frames": [
+    {
+      "X": 0,
+      "Y": 0,
+      "Width": 32,
+      "Height": 32,
+      "Duration": 850
+    },
+    {
+      "X": 32,
+      "Y": 0,
+      "Width": 32,
+      "Height": 32,
+      "Duration": 180
+    },
+    {
+      "X": 64,
+      "Y": 0,
+      "Width": 32,
+      "Height": 32,
+      "Duration": 130
+    },
+    {
+      "X": 96,
+      "Y": 0,
+      "Width": 32,
+      "Height": 32,
+      "Duration": 220
+    },
+    {
+      "X": 128,
+      "Y": 0,
+      "Width": 32,
+      "Height": 32,
+      "Duration": 140
+    },
+    {
+      "X": 160,
+      "Y": 0,
+      "Width": 32,
+      "Height": 32,
+      "Duration": 200
+    },
+    {
+      "X": 192,
+      "Y": 0,
+      "Width": 32,
+      "Height": 32,
+      "Duration": 120
+    },
+    {
+      "X": 224,
+      "Y": 0,
+      "Width": 32,
+      "Height": 32,
+      "Duration": 160
+    },
+    {
+      "X": 256,
+      "Y": 0,
+      "Width": 32,
+      "Height": 32,
+      "Duration": 220
+    },
+    {
+      "X": 288,
+      "Y": 0,
+      "Width": 32,
+      "Height": 32,
+      "Duration": 140
+    },
+    {
+      "X": 320,
+      "Y": 0,
+      "Width": 32,
+      "Height": 32,
+      "Duration": 240
+    },
+    {
+      "X": 352,
+      "Y": 0,
+      "Width": 32,
+      "Height": 32,
+      "Duration": 240
+    },
+    {
+      "X": 384,
+      "Y": 0,
+      "Width": 32,
+      "Height": 32,
+      "Duration": 150
+    },
+    {
+      "X": 416,
+      "Y": 0,
+      "Width": 32,
+      "Height": 32,
+      "Duration": 850
+    }
+  ],
+  "StartFrame": 2,
+  "SingFrom": 4,
+  "SingThrough": 11,
+  "EndFrame": 13,
+  "SongDurationMs": 6954.53514739229,
+  "PrankSongDurationMs": 85927.1201814059
+}

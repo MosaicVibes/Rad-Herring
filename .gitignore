@@ -1,0 +1,7 @@
+**/bin/
+**/obj/
+**/config.json
+.vs/
+*.user
+*.suo
+.DS_Store

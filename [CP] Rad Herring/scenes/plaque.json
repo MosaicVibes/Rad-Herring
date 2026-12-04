@@ -1,0 +1,85 @@
+{
+  "Changes": [
+    {
+      "LogName": "The translated in-place plaque definition",
+      "Action": "EditData",
+      "Target": "Mods/LocalSoup.RadHerring/PlaqueScene",
+      "Entries": {
+        "Herring": {
+          "Enabled": true,
+          "ContentPackId": "LocalSoup.SingingHerring.Content",
+          "ProviderId": "LocalSoup.RadHerring.Wrenches",
+          "FurnitureIds": [
+            "(F)MosaicVibes.MosaicBay_RadHerring",
+            "(F)LocalSoup.SingingHerring_Herring"
+          ],
+          "TextureAsset": "Mods/MosaicVibes.MosaicBay/RadHerring",
+          "AnimationAsset": "Mods/LocalSoup.RadHerring/Animation",
+          "SongCue": "LocalSoup.SingingHerring_Song",
+          "PrankCue": "MosaicVibes.MosaicBay_RadHerringPrank",
+          "QuietCue": "LocalSoup.SingingHerring_Quiet",
+          "SwitchCue": "smallSelect",
+          "EarnedSongs": [
+            "LocalSoup.SingingHerring_Jukebox",
+            "LocalSoup.SingingHerring_UnapologeticFish"
+          ],
+          "Playback": {
+            "Enabled": true,
+            "TriggerRadiusTiles": 4,
+            "RearmRadiusTiles": 4,
+            "CooldownSeconds": 0,
+            "Volume": 0.65
+          },
+          "Timing": {
+            "StartleAtMs": 350,
+            "QuestionAtMs": 1800,
+            "AfterDanceMs": 3000
+          },
+          "Completion": "all-distinct",
+          "BrokenEmote": 12,
+          "StartleEmote": 16,
+          "StartleJump": 4,
+          "FacePlaqueBeforeQuestion": true,
+          "MissEmotes": [
+            8,
+            12
+          ],
+          "Checks": [
+            {
+              "Id": "side",
+              "Label": "{{i18n:scene.check.side}}",
+              "Miss": "{{i18n:scene.noSwitch.side}}",
+              "Facing": "clockwise"
+            },
+            {
+              "Id": "bottom",
+              "Label": "{{i18n:scene.check.bottom}}",
+              "Miss": "{{i18n:scene.noSwitch.bottom}}",
+              "Facing": "down"
+            },
+            {
+              "Id": "tail",
+              "Label": "{{i18n:scene.check.tail}}",
+              "Miss": "{{i18n:scene.noSwitch.tail}}",
+              "Facing": "opposite"
+            }
+          ],
+          "Words": {
+            "Description": "{{i18n:plaque.description}}",
+            "SwitchQuestion": "{{i18n:switch.question | state = @state}}",
+            "RevealedSwitchQuestion": "{{i18n:switch.sound.question | state = @state}}",
+            "StateOn": "{{i18n:switch.state.on}}",
+            "StateOff": "{{i18n:switch.state.off}}",
+            "SwitchOn": "{{i18n:switch.on}}",
+            "SwitchOff": "{{i18n:switch.off}}",
+            "SwitchLeave": "{{i18n:switch.leave}}",
+            "Broken": "{{i18n:scene.broken}}",
+            "Question": "{{i18n:scene.question}}",
+            "Leave": "{{i18n:scene.leave}}",
+            "Muted": "{{i18n:scene.muted}}"
+          }
+        }
+      }
+    }
+  ]
+}

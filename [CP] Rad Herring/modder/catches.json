@@ -1,0 +1,20 @@
+{
+  "Changes": [
+    {
+      "LogName": "The CP-configured accepted-catch definition",
+      "Action": "EditData",
+      "Target": "Mods/LocalSoup.RadHerring/Wrenches/Catches",
+      "Entries": {
+        "Herring": {
+          "Enabled": true,
+          "ContentPackId": "LocalSoup.SingingHerring.Content",
+          "ProviderId": "Spiderbuttons.BETAS",
+          "FishId": "(O){{QualifyingFish}}",
+          "LetterId": "LocalSoup.SingingHerring_Willy",
+          "CatchDayKey": "MosaicVibes.MosaicBay/RadHerring/firstCatchDay",
+          "DelayDays": "{{DeliveryDelay}}"
+        }
+      }
+    }
+  ]
+}

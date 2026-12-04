@@ -1,0 +1,40 @@
+{
+  "Changes": [
+    {
+      "Action": "Load",
+      "Target": "Mods/LocalSoup.RadHerring/Wrenches/Catches",
+      "FromFile": "scenes/empty.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "modder/catches.json"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/TriggerActions",
+      "Entries": {
+        "LocalSoup.RadHerring_PullNotice": {
+          "Id": "LocalSoup.RadHerring_PullNotice",
+          "Trigger": "Spiderbuttons.BETAS_FishCaught",
+          "Condition": "ITEM_ID Target (O){{QualifyingFish}}",
+          "Action": "LocalSoup.RadHerring.Wrenches_PullNoticed Herring",
+          "MarkActionApplied": false
+        }
+      },
+      "When": { "HasMod": "Spiderbuttons.BETAS" }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/TriggerActions",
+      "Entries": {
+        "LocalSoup.RadHerring_DueLetter": {
+          "Id": "LocalSoup.RadHerring_DueLetter",
+          "Trigger": "DayStarted",
+          "Condition": "LocalSoup.RadHerring.Wrenches_GiftDue Herring, !PLAYER_HAS_MAIL Current LocalSoup.SingingHerring_Willy",
+          "Action": "AddMail Current LocalSoup.SingingHerring_Willy Now",
+          "MarkActionApplied": false
+        }
+      }
+    }
+  ]
+}

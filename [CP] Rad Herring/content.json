@@ -1,0 +1,148 @@
+{
+  "Format": "2.9.0",
+  "Changes": [
+    {
+      "LogName": "The editable in-place plaque scene",
+      "Action": "Load",
+      "Target": "Mods/LocalSoup.RadHerring/PlaqueScene",
+      "FromFile": "scenes/empty.json"
+    },
+    {
+      "LogName": "CP expands the scene's editable translations",
+      "Action": "Include",
+      "FromFile": "scenes/plaque.json"
+    },
+    {
+      "LogName": "The editable source-frame timeline",
+      "Action": "Load",
+      "Target": "Mods/LocalSoup.RadHerring/Animation",
+      "FromFile": "assets/animation.json"
+    },
+    {
+      "LogName": "The Mosaic Bay plaque texture",
+      "Action": "Load",
+      "Target": "Mods/MosaicVibes.MosaicBay/RadHerring",
+      "FromFile": "assets/Herring.png"
+    },
+    {
+      "LogName": "Our manually drawn herring, in its own texture",
+      "Action": "Load",
+      "Target": "Mods/LocalSoup.SingingHerring/Herring",
+      "FromFile": "assets/Herring.png"
+    },
+    {
+      "LogName": "A normal, saveable wall plaque",
+      "Action": "EditData",
+      "Target": "Data/Furniture",
+      "Entries": {
+        "LocalSoup.SingingHerring_Herring": "Singing Herring/painting/2 2/2 2/1/0/0/{{i18n:plaque.name}}/0/Mods\\LocalSoup.SingingHerring\\Herring/true",
+        "MosaicVibes.MosaicBay_RadHerring": "Rad Herring/painting/2 2/2 2/1/0/0/{{i18n:plaque.name}}/0/Mods\\MosaicVibes.MosaicBay\\RadHerring/true"
+      }
+    },
+    {
+      "LogName": "The herring's original little tune",
+      "Action": "EditData",
+      "Target": "Data/AudioChanges",
+      "Entries": {
+        "LocalSoup.SingingHerring_Song": {
+          "Id": "LocalSoup.SingingHerring_Song",
+          "FilePaths": [
+            "{{AbsoluteFilePath: assets/Herring.wav}}"
+          ],
+          "Category": "Sound",
+          "StreamedVorbis": false,
+          "Looped": false,
+          "UseReverb": false
+        },
+        "LocalSoup.SingingHerring_Jukebox": {
+          "Id": "LocalSoup.SingingHerring_Jukebox",
+          "FilePaths": [
+            "{{AbsoluteFilePath: assets/Herring Jukebox.ogg}}"
+          ],
+          "Category": "Music",
+          "StreamedVorbis": true,
+          "Looped": true,
+          "UseReverb": false
+        },
+        "LocalSoup.SingingHerring_UnapologeticFish": {
+          "Id": "LocalSoup.SingingHerring_UnapologeticFish",
+          "FilePaths": [
+            "{{AbsoluteFilePath: assets/Unapologetic Fish.ogg}}"
+          ],
+          "Category": "Music",
+          "StreamedVorbis": true,
+          "Looped": true,
+          "UseReverb": false
+        },
+        "LocalSoup.SingingHerring_Quiet": {
+          "Id": "LocalSoup.SingingHerring_Quiet",
+          "FilePaths": [
+            "{{AbsoluteFilePath: assets/Quiet.wav}}"
+          ],
+          "Category": "Music",
+          "StreamedVorbis": false,
+          "Looped": true,
+          "UseReverb": false
+        },
+        "MosaicVibes.MosaicBay_RadHerringPrank": {
+          "Id": "MosaicVibes.MosaicBay_RadHerringPrank",
+          "FilePaths": [
+            "{{AbsoluteFilePath: assets/Unapologetic Fish.ogg}}"
+          ],
+          "Category": "Sound",
+          "StreamedVorbis": true,
+          "Looped": true,
+          "UseReverb": false
+        }
+      }
+    },
+    {
+      "LogName": "Both full songs are heard rewards, never the private wall cues",
+      "Action": "EditData",
+      "Target": "Data/JukeboxTracks",
+      "Entries": {
+        "LocalSoup.SingingHerring_Jukebox": {
+          "Name": "{{i18n:jukebox.name}}",
+          "Available": null
+        },
+        "LocalSoup.SingingHerring_UnapologeticFish": {
+          "Name": "{{i18n:jukebox.unapologetic.name}}",
+          "Available": null
+        },
+        "LocalSoup.SingingHerring_Quiet": {
+          "Name": "{{i18n:jukebox.private.quiet}}",
+          "Available": false
+        },
+        "LocalSoup.SingingHerring_Song": {
+          "Name": "{{i18n:jukebox.private.short}}",
+          "Available": false
+        },
+        "MosaicVibes.MosaicBay_RadHerringPrank": {
+          "Name": "{{i18n:jukebox.private.prank}}",
+          "Available": false
+        }
+      }
+    },
+    {
+      "LogName": "An unsigned, faintly wet enclosure",
+      "Action": "EditData",
+      "Target": "Data/mail",
+      "Entries": {
+        "LocalSoup.SingingHerring_Willy": "{{i18n:letter.body}}%item id (F)MosaicVibes.MosaicBay_RadHerring 1 %%[#]{{i18n:letter.title}}"
+      }
+    },
+    {
+      "Action": "Include",
+      "FromFile": "modder/catch-patches.json"
+    }
+  ],
+  "ConfigSchema": {
+    "QualifyingFish": {
+      "Default": "147"
+    },
+    "DeliveryDelay": {
+      "AllowValues": "0,1,2,3,4,5,6,7,14,28",
+      "Default": "2"
+    }
+  }
+}
