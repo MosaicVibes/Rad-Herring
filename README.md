@@ -8,6 +8,10 @@ Part of **Mosaic Mods**, by [MosaicVibes](https://github.com/MosaicVibes).
 The editable pack and matching helper source live at
 [MosaicVibes/Rad-Herring](https://github.com/MosaicVibes/Rad-Herring).
 
+For the ready-to-install pack, open [Releases](https://github.com/MosaicVibes/Rad-Herring/releases)
+and choose **Rad Herring (MP).zip** under Assets. The repository's Code tab
+keeps the editable files and helper source together.
+
 **This is a development preview, not the finished public release.** Use a
 separate test save while trying it. The latest sound-switch repair is in this
 candidate; its complete in-game trials are still unfinished.
